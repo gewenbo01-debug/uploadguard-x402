@@ -19,3 +19,5 @@ npx -y github:gewenbo01-debug/uploadguard-x402 --stdio
 ```
 
 [![UploadGuard x402 MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/uploadguard-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/uploadguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-uploadguard-x402-4678299d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-uploadguard-x402-4678299d)
+
