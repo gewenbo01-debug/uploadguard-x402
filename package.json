@@ -1,0 +1,32 @@
+{
+  "name": "uploadguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms File Upload, S3/R2 Presigned URL, SVG XSS, Zip-Slip & Polyglot Magic-Byte Firewall catching MIME spoofing, path traversal, SVG scripts & missing size caps via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "uploadguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "file-upload-security",
+    "zip-slip-detector",
+    "svg-xss-sanitizer",
+    "s3-presigned-url",
+    "magic-byte-validation",
+    "polyglot-file-scanner",
+    "path-traversal",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
